@@ -1,0 +1,1 @@
+import{g as r}from"./index-Dw8qBGwv.js";import{u as s}from"./live-Cb6qwsL4.js";function i(){return s(async()=>Object.fromEntries((await r.users.toArray()).map(a=>[a.id,a.displayName])),[],{})}function o(){return s(async()=>(await r.users.where("portal").equals("staff").toArray()).filter(a=>a.active),[],[])}export{o as a,i as u};

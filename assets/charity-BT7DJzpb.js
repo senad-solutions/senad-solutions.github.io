@@ -1,0 +1,1 @@
+import{C as o}from"./charity-page-CFx2YR9b.js";import"./index-Dw8qBGwv.js";import"./accounting-BocXZs4o.js";import"./data-table-DUgkt3Mt.js";import"./key-value-BY9i4z3z.js";import"./money-BOt4PGxT.js";import"./card-tMpwFMmN.js";import"./live-Cb6qwsL4.js";import"./format-pmpqkIgp.js";import"./strings-DB8F0SyL.js";import"./i18n-I89r7Was.js";const f=o;export{f as component};
